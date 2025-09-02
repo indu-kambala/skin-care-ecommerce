@@ -1,8 +1,16 @@
 # Aura - Skincare eCommerce Website
 
 A beautiful, modern skincare eCommerce website built with HTML, CSS, and vanilla JavaScript. Features a stunning lavender and pastel color palette with responsive design.
+<img width="1878" height="785" alt="image" src="https://github.com/user-attachments/assets/dc495eb6-2a4e-4d85-a607-a03575854423" />
+<img width="1875" height="986" alt="image" src="https://github.com/user-attachments/assets/1e740da0-d588-494d-b9a9-e683f95fac12" />
+<img width="1884" height="810" alt="image" src="https://github.com/user-attachments/assets/7cc1f866-3f1c-4a44-a36c-225eacb6c6f8" />
+<img width="1865" height="787" alt="image" src="https://github.com/user-attachments/assets/6215f007-b139-472e-9f15-1c443cb18c6f" />
+<img width="1903" height="871" alt="image" src="https://github.com/user-attachments/assets/b4330d63-1756-4fec-834b-2c65d2d70f0e" />
+<img width="1884" height="982" alt="image" src="https://github.com/user-attachments/assets/27c680a3-df96-40da-b0e9-abb03257db90" />
 
 ## 🌟 Features
+## 🚀 Demo  
+Check out the live demo here: https://skin-care-ecommerce-iota.vercel.app/ 
 
 ### **Home Page (`index.html`)**
 - **Hero Section**: Eye-catching gradient background with compelling copy
